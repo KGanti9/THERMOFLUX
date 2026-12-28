@@ -1,0 +1,92 @@
+# The planned experiment with the 6.35 mm steel layer, from the DRAFT design.
+# Nothing here has been measured. Assumed: contact resistances, loss
+# coefficients, sensor time constants and all temperatures.
+
+title = "Warm block on Al / 304 steel 6.35 mm / Al (draft design, assumed inputs)"
+materials_file = "../materials/materials.toml"
+
+ambient_C = 21.0
+side_h_W_m2K = 2.5          # assumed effective loss through the foam
+
+[specimen]
+width_m = 0.0508
+depth_m = 0.0508
+
+[top]
+type = "convection"
+h_W_m2K = 2.5               # assumed, same foam
+
+[bottom]
+type = "convection"
+h_W_m2K = 2.5               # assumed, same foam
+
+[[layers]]
+name = "source"
+material = "aluminium_6061_t6"
+thickness_m = 0.0127
+cells = 16
+initial_C = 43.0
+
+[[layers]]
+name = "block_1"
+material = "aluminium_6061_t6"
+thickness_m = 0.0127
+cells = 16
+initial_C = 21.0
+
+[[layers]]
+name = "steel"
+material = "stainless_304"
+thickness_m = 0.00635
+cells = 20
+initial_C = 21.0
+
+[[layers]]
+name = "block_2"
+material = "aluminium_6061_t6"
+thickness_m = 0.0127
+cells = 16
+initial_C = 21.0
+
+[[contacts]]
+between = ["source", "block_1"]
+resistance_m2K_W = 3e-4
+basis = "assumed"
+
+[[contacts]]
+between = ["block_1", "steel"]
+resistance_m2K_W = 3e-4
+basis = "assumed"
+
+[[contacts]]
+between = ["steel", "block_2"]
+resistance_m2K_W = 3e-4
+basis = "assumed"
+
+[[sensors]]
+name = "T1"
+layer = "block_1"
+depth_m = 0.00635
+time_constant_s = 1.0       # assumed, fast pair
+
+[[sensors]]
+name = "T2"
+layer = "block_2"
+depth_m = 0.00635
+time_constant_s = 1.0       # assumed, fast pair
+
+[[sensors]]
+name = "T3"
+layer = "block_1"
+depth_m = 0.00635
+time_constant_s = 4.3       # assumed, slow pair
+
+[[sensors]]
+name = "T5"
+layer = "block_2"
+depth_m = 0.00635
+time_constant_s = 4.3       # assumed, slow pair
+
+[time]
+end_s = 1200.0
+step_s = 0.1

@@ -1,0 +1,69 @@
+{
+  "note": "SYNTHETIC: computed from exact solutions with assumed inputs. No measurement is involved.",
+  "true_R_m2K_W": 0.0003,
+  "true_loss_W_m2K": 2.5,
+  "lags_s": [
+    1.0,
+    4.3
+  ],
+  "error_in_R_percent": {
+    "bare": {
+      "fast pair (reference)": -0.039056749227983634,
+      "lag ignored, T1 with T5": 38.61871024184864,
+      "lag ignored, T3 with T2": -39.38053913686234,
+      "matched slow pair": -0.035462357262461275,
+      "lag measured on bare Al": 0.9321075243947652,
+      "lag fitted with R": 6.4374853981845614,
+      "lag fitted with R: lag found (s)": 2.8135398598887216,
+      "lag measured on bare Al: lag found (s)": 3.2802834834585712
+    },
+    "steel_6mm": {
+      "fast pair (reference)": -0.0041323368405343786,
+      "lag ignored, T1 with T5": 14.82602827923456,
+      "lag ignored, T3 with T2": -14.656183595537764,
+      "matched slow pair": -0.007092608244607668,
+      "lag measured on bare Al": 0.30595619468880564,
+      "lag fitted with R": 0.8070235206485865,
+      "lag fitted with R: lag found (s)": 3.1687474739859898,
+      "lag measured on bare Al: lag found (s)": 3.2802834834585712
+    },
+    "steel_13mm": {
+      "fast pair (reference)": -0.00023167880448538014,
+      "lag ignored, T1 with T5": 11.929084805898515,
+      "lag ignored, T3 with T2": -11.824136403372187,
+      "matched slow pair": -0.0035835304408649016,
+      "lag measured on bare Al": 0.206423644182685,
+      "lag fitted with R": 0.4327994934733903,
+      "lag fitted with R: lag found (s)": 3.2177086892129823,
+      "lag measured on bare Al: lag found (s)": 3.2802834834585712
+    }
+  },
+  "noise_K": 0.05,
+  "repeats": 40,
+  "with_noise": {
+    "bare: R and loss": {
+      "mean_error_percent": -0.0953227145909924,
+      "scatter_percent": 0.5539987589857502,
+      "quoted_standard_error_percent": 0.5255346065342936,
+      "within_2_standard_errors": 0.95
+    },
+    "bare: R, loss and lag": {
+      "mean_error_percent": 6.78474483944909,
+      "scatter_percent": 1.4905642844705322,
+      "quoted_standard_error_percent": 1.2109401020506443,
+      "within_2_standard_errors": 0.0
+    },
+    "steel_6mm: R and loss": {
+      "mean_error_percent": -0.08545934889745338,
+      "scatter_percent": 0.4325757822344424,
+      "quoted_standard_error_percent": 0.40017803513927647,
+      "within_2_standard_errors": 0.95
+    },
+    "steel_6mm: R, loss and lag": {
+      "mean_error_percent": 0.7256921490193075,
+      "scatter_percent": 0.6249860905538255,
+      "quoted_standard_error_percent": 0.7119819861731423,
+      "within_2_standard_errors": 0.875
+    }
+  }
+}

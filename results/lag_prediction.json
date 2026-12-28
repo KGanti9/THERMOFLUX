@@ -1,0 +1,102 @@
+{
+  "note": "SYNTHETIC: computed from exact solutions with assumed inputs. No measurement is involved.",
+  "target": "steel_13mm",
+  "standard_uncertainty_of_ratio": {
+    "from the change in R itself": 0.055990922993536696,
+    "from the change relative to R": 0.14538140184379578
+  },
+  "cases": {
+    "First-order, as assumed": {
+      "campaigns": 40,
+      "mean_ratio": 1.013303586164033,
+      "scatter": 0.05599092299353669,
+      "supported": 1.0,
+      "inconclusive": 0.0,
+      "rejected": 0.0,
+      "mean_rmse_of_lag_fit_K": 0.0665872119388489
+    },
+    "Half the signal arrives early": {
+      "campaigns": 16,
+      "mean_ratio": 1.177425963417777,
+      "scatter": 0.04946907262281084,
+      "supported": 0.1875,
+      "inconclusive": 0.8125,
+      "rejected": 0.0,
+      "mean_rmse_of_lag_fit_K": 0.09048783457287246
+    },
+    "Slow probes read 2% low": {
+      "campaigns": 16,
+      "mean_ratio": 1.3129705892827985,
+      "scatter": 0.060076724718332974,
+      "supported": 0.0,
+      "inconclusive": 0.6875,
+      "rejected": 0.3125,
+      "mean_rmse_of_lag_fit_K": 0.15733237468779343
+    },
+    "Lag 40% shorter in the second stack": {
+      "campaigns": 16,
+      "mean_ratio": 0.6010044558676512,
+      "scatter": 0.06086970692166186,
+      "supported": 0.0,
+      "inconclusive": 0.25,
+      "rejected": 0.75,
+      "mean_rmse_of_lag_fit_K": 0.06675922807657993
+    },
+    "Slow probes read 1% low (the check's limit)": {
+      "campaigns": 16,
+      "mean_ratio": 1.1330555436789949,
+      "scatter": 0.06706099304993196,
+      "supported": 0.6875,
+      "inconclusive": 0.3125,
+      "rejected": 0.0,
+      "mean_rmse_of_lag_fit_K": 0.10447921420191708
+    },
+    "Slow probes read 1% high (the check's limit)": {
+      "campaigns": 16,
+      "mean_ratio": 0.8944491329209694,
+      "scatter": 0.07219287019800447,
+      "supported": 0.625,
+      "inconclusive": 0.375,
+      "rejected": 0.0,
+      "mean_rmse_of_lag_fit_K": 0.10352894700270152
+    }
+  },
+  "one_line_ratio": {
+    "lag_difference_s": 3.3,
+    "stacks": {
+      "bare": {
+        "contact_delay_s": 9.217151999999995,
+        "whole_delay_s": 11.553635640718557,
+        "full_model_percent": 38.0020868133049,
+        "ratio_percent": 35.80281631462735,
+        "rival_percent": 28.56243785609603,
+        "change_if_R_is_20_percent_higher": {
+          "absolute": 0.002908687377565,
+          "relative": -0.1642427605186959
+        }
+      },
+      "steel_6mm": {
+        "contact_delay_s": 25.959054000000005,
+        "whole_delay_s": 47.56482818582836,
+        "full_model_percent": 14.583583742637977,
+        "ratio_percent": 12.712327652617846,
+        "rival_percent": 6.937899548606409,
+        "change_if_R_is_20_percent_higher": {
+          "absolute": 0.0011076810673407156,
+          "relative": -0.16574359911054937
+        }
+      },
+      "steel_13mm": {
+        "contact_delay_s": 33.483804,
+        "whole_delay_s": 84.97712706427144,
+        "full_model_percent": 11.745734701067056,
+        "ratio_percent": 9.855511040501849,
+        "rival_percent": 3.8833979377816386,
+        "change_if_R_is_20_percent_higher": {
+          "absolute": 4.335561791801723e-07,
+          "relative": -0.1666663053698506
+        }
+      }
+    }
+  }
+}

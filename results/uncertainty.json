@@ -1,0 +1,78 @@
+{
+  "note": "SYNTHETIC: computed from exact solutions with assumed inputs. No measurement is involved.",
+  "assumed_standard_uncertainties": {
+    "scale_c_block": 0.06,
+    "scale_k_block": 0.07,
+    "scale_c_layer": 0.06,
+    "scale_k_layer": 0.05,
+    "depth_shift_in": 0.0005,
+    "depth_shift_out": 0.0005,
+    "offset": 0.03,
+    "gain": 0.003,
+    "warm_start": 0.03,
+    "ambient_shift": 0.2,
+    "lag_difference": 0.2,
+    "scan_delay": 0.05
+  },
+  "R_budget_percent": {
+    "bare": {
+      "scale_c_block": 7.523844810618694,
+      "scale_k_block": 1.7778876338836236,
+      "depth_shift_in": 1.5047860488602944,
+      "depth_shift_out": 0.5091493150253323,
+      "offset": 0.9845448943536608,
+      "gain": 0.365320755372969,
+      "warm_start": 0.14832598427203547,
+      "ambient_shift": 0.010463221530819354,
+      "lag_difference": 2.2001964848740556,
+      "scan_delay": 0.5464698489360398,
+      "noise": 0.5157386524027092,
+      "total": 8.295969952704459
+    },
+    "steel_6mm": {
+      "scale_c_block": 7.658556040610417,
+      "scale_k_block": 0.8967951788288689,
+      "scale_c_layer": 3.3127607203578604,
+      "scale_k_layer": 3.502241183569815,
+      "depth_shift_in": 0.8339050541749583,
+      "depth_shift_out": 0.19918063488531418,
+      "offset": 1.3377399164985022,
+      "gain": 0.44302997190157034,
+      "warm_start": 0.43810590410981376,
+      "ambient_shift": 0.03210374743894416,
+      "lag_difference": 0.8576304418273532,
+      "scan_delay": 0.2137994907952865,
+      "noise": 0.3984690770311093,
+      "total": 9.303315460589664
+    },
+    "steel_13mm": {
+      "scale_c_block": 8.122854184245549,
+      "scale_k_block": 0.8954834846719941,
+      "scale_c_layer": 7.005829143682278,
+      "scale_k_layer": 6.9676378839248185,
+      "depth_shift_in": 0.8657042374835046,
+      "depth_shift_out": 0.16283252624205785,
+      "offset": 2.003348798466993,
+      "gain": 0.5519929150952493,
+      "warm_start": 0.6231954697821555,
+      "ambient_shift": 0.06340968258098338,
+      "lag_difference": 0.6984153070413166,
+      "scan_delay": 0.1742728550256244,
+      "noise": 0.4746805643295069,
+      "total": 13.063008890585062
+    }
+  },
+  "monte_carlo_steel_6mm": {
+    "draws": 100,
+    "mean_percent": 0.2577162550195783,
+    "scatter_percent": 9.410405958829827,
+    "linear_budget_percent": 9.303315460589664
+  },
+  "prediction_13mm_from_6mm": {
+    "rebuild_scatter_in_R": 0.2,
+    "widest_95_half_width_K": 0.4770258821923424,
+    "at_time_s": 65.0,
+    "half_width_at_1200s_K": 0.10721686286291872,
+    "median_rmse_K": 0.06725029282746411
+  }
+}

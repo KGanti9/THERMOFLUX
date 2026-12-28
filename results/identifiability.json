@@ -1,0 +1,281 @@
+{
+  "note": "SYNTHETIC: computed from exact solutions with assumed inputs. No measurement is involved.",
+  "noise_K": 0.05,
+  "units": "standard errors in percent, except lag_difference (s) and depth (m)",
+  "single_run": {
+    "bare": {
+      "R, loss": {
+        "standard_error": {
+          "R": 0.5157386524027094,
+          "h_loss": 11.613658594775888
+        },
+        "R_error_if_rest_known_percent": 0.5123377549319778,
+        "largest_correlation": [
+          "R",
+          "h_loss",
+          -0.11465151157948526
+        ],
+        "condition_number": 1.1220505671243595
+      },
+      "R, loss, lag": {
+        "standard_error": {
+          "R": 0.8597342213615389,
+          "h_loss": 11.690267812256518,
+          "lag_difference": 0.06252748609863068
+        },
+        "R_error_if_rest_known_percent": 0.5123377549319778,
+        "largest_correlation": [
+          "R",
+          "lag_difference",
+          -0.8000888629531997
+        ],
+        "condition_number": 3.0265372202604772
+      },
+      "R, loss, block c": {
+        "standard_error": {
+          "R": 24.19250324905451,
+          "h_loss": 23.199109522933718,
+          "scale_c_block": 19.28828088107068
+        },
+        "R_error_if_rest_known_percent": 0.5123377549319778,
+        "largest_correlation": [
+          "R",
+          "scale_c_block",
+          -0.999772743087788
+        ],
+        "condition_number": 94.70695728571322
+      },
+      "R, loss, T2 depth": {
+        "standard_error": {
+          "R": 0.8666266285178944,
+          "h_loss": 11.625702266578482,
+          "depth_shift_out": 0.0006839439190332437
+        },
+        "R_error_if_rest_known_percent": 0.5123377549319778,
+        "largest_correlation": [
+          "depth_shift_out",
+          "R",
+          -0.8036438448403096
+        ],
+        "condition_number": 3.063414896228298
+      }
+    },
+    "steel_6mm": {
+      "R, loss": {
+        "standard_error": {
+          "R": 0.39846907703110945,
+          "h_loss": 4.650287836568665
+        },
+        "R_error_if_rest_known_percent": 0.39163606905435483,
+        "largest_correlation": [
+          "R",
+          "h_loss",
+          -0.1843969720121238
+        ],
+        "condition_number": 1.2050615496567323
+      },
+      "R, loss, lag": {
+        "standard_error": {
+          "R": 0.6252967512184149,
+          "h_loss": 4.725507250241702,
+          "lag_difference": 0.11237718323175754
+        },
+        "R_error_if_rest_known_percent": 0.39163606905435483,
+        "largest_correlation": [
+          "lag_difference",
+          "R",
+          -0.7706588361331858
+        ],
+        "condition_number": 2.842464357268933
+      },
+      "R, loss, layer k": {
+        "standard_error": {
+          "R": 25.255884472354985,
+          "h_loss": 4.702890652032873,
+          "scale_k_layer": 36.05225850338519
+        },
+        "R_error_if_rest_known_percent": 0.39163606905435483,
+        "largest_correlation": [
+          "R",
+          "scale_k_layer",
+          0.9998755310240727
+        ],
+        "condition_number": 131.06584247721455
+      },
+      "R, loss, layer k and c": {
+        "standard_error": {
+          "R": 29.510064714686195,
+          "h_loss": 4.985651943746764,
+          "scale_k_layer": 40.48570975512897,
+          "scale_c_layer": 4.276147538232759
+        },
+        "R_error_if_rest_known_percent": 0.39163606905435483,
+        "largest_correlation": [
+          "R",
+          "scale_k_layer",
+          0.9973674741124786
+        ],
+        "condition_number": 181.33643819649322
+      },
+      "R, loss, block c": {
+        "standard_error": {
+          "R": 5.144387603842741,
+          "h_loss": 5.109424252334097,
+          "scale_c_block": 4.01819787527536
+        },
+        "R_error_if_rest_known_percent": 0.39163606905435483,
+        "largest_correlation": [
+          "R",
+          "scale_c_block",
+          -0.9969956899260378
+        ],
+        "condition_number": 26.50409860558825
+      },
+      "R, loss, T2 depth": {
+        "standard_error": {
+          "R": 0.6302684336402831,
+          "h_loss": 4.667212375853451,
+          "depth_shift_out": 0.0012258329558603495
+        },
+        "R_error_if_rest_known_percent": 0.39163606905435483,
+        "largest_correlation": [
+          "depth_shift_out",
+          "R",
+          -0.7747879264759255
+        ],
+        "condition_number": 2.8829273521703334
+      }
+    },
+    "steel_13mm": {
+      "R, loss": {
+        "standard_error": {
+          "R": 0.474680564329507,
+          "h_loss": 3.7969997218487936
+        },
+        "R_error_if_rest_known_percent": 0.4619049289950846,
+        "largest_correlation": [
+          "h_loss",
+          "R",
+          -0.23044299808763818
+        ],
+        "condition_number": 1.2644753065922487
+      },
+      "R, loss, lag": {
+        "standard_error": {
+          "R": 0.7488683532504431,
+          "h_loss": 3.893362495224132,
+          "lag_difference": 0.16586355510639847
+        },
+        "R_error_if_rest_known_percent": 0.4619049289950846,
+        "largest_correlation": [
+          "R",
+          "lag_difference",
+          -0.7734446599578602
+        ],
+        "condition_number": 2.899161297012718
+      },
+      "R, loss, layer k": {
+        "standard_error": {
+          "R": 20.470576202454506,
+          "h_loss": 3.8992441629404206,
+          "scale_k_layer": 14.685803319834939
+        },
+        "R_error_if_rest_known_percent": 0.4619049289950846,
+        "largest_correlation": [
+          "R",
+          "scale_k_layer",
+          0.9997311121602898
+        ],
+        "condition_number": 90.84411294967512
+      },
+      "R, loss, layer k and c": {
+        "standard_error": {
+          "R": 26.887920132485014,
+          "h_loss": 4.586609455585913,
+          "scale_k_layer": 17.018429930790624,
+          "scale_c_layer": 4.666957319201051
+        },
+        "R_error_if_rest_known_percent": 0.4619049289950846,
+        "largest_correlation": [
+          "scale_k_layer",
+          "R",
+          0.9844298264332572
+        ],
+        "condition_number": 135.748695794909
+      },
+      "R, loss, block c": {
+        "standard_error": {
+          "R": 4.98415173720528,
+          "h_loss": 3.9755123677801913,
+          "scale_c_block": 3.664842178747091
+        },
+        "R_error_if_rest_known_percent": 0.4619049289950846,
+        "largest_correlation": [
+          "scale_c_block",
+          "R",
+          -0.9954545325468922
+        ],
+        "condition_number": 21.923175630408064
+      },
+      "R, loss, T2 depth": {
+        "standard_error": {
+          "R": 0.7568921996015775,
+          "h_loss": 3.8218557826224417,
+          "depth_shift_out": 0.0018102824421270592
+        },
+        "R_error_if_rest_known_percent": 0.4619049289950846,
+        "largest_correlation": [
+          "R",
+          "depth_shift_out",
+          -0.778903160630705
+        ],
+        "condition_number": 2.9543627226031526
+      }
+    }
+  },
+  "two_thicknesses": {
+    "R, loss": {
+      "R_standard_error_percent": 0.3051928451742808,
+      "condition_number": 1.2310409271503726
+    },
+    "R, loss, layer k": {
+      "R_standard_error_percent": 0.9320230532042758,
+      "condition_number": 6.223708380126025
+    },
+    "R, loss, layer k and c": {
+      "R_standard_error_percent": 0.9430866209454037,
+      "condition_number": 18.929674072526755
+    }
+  },
+  "profile": {
+    "R_over_true": [
+      0.6,
+      0.75,
+      0.9,
+      1.0,
+      1.1,
+      1.25,
+      1.4
+    ],
+    "rmse_K": {
+      "loss refitted": [
+        0.15455648350791976,
+        0.09402932070741493,
+        0.03664659465442694,
+        0.00013375688634086096,
+        0.03549739972653836,
+        0.08667182457509907,
+        0.13558695919843045
+      ],
+      "loss and steel k refitted": [
+        0.003319029859301929,
+        0.0017465057944230466,
+        0.0005720177547270289,
+        0.0001330442232792916,
+        0.0006460301857507309,
+        0.0015351618838531983,
+        0.0026858746677885996
+      ]
+    }
+  }
+}
