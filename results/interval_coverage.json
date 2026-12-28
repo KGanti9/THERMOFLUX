@@ -1,0 +1,24 @@
+{
+  "note": "SYNTHETIC: computed from exact solutions with assumed inputs. No measurement is involved.",
+  "campaigns": 24,
+  "6.35 mm steel": {
+    "mean_ratio": 1.0206915390270928,
+    "scatter": 0.02985453938739758,
+    "mean_quoted_uncertainty": 0.05795454581069912,
+    "intervals_containing_1": 1.0,
+    "supported": 24,
+    "inconclusive": 0,
+    "rejected": 0,
+    "gain_check_passed": 23
+  },
+  "12.7 mm steel, held out": {
+    "mean_ratio": 1.010694398727158,
+    "scatter": 0.047947655747790266,
+    "mean_quoted_uncertainty": 0.07602637932875683,
+    "intervals_containing_1": 1.0,
+    "supported": 24,
+    "inconclusive": 0,
+    "rejected": 0,
+    "gain_check_passed": 21
+  }
+}

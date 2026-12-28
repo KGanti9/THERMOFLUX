@@ -1,0 +1,39 @@
+# Published room-temperature properties, SI units. None of these is a measurement
+# of the project's own specimens: replace density with a weighed and measured
+# value, and set basis = "measured", once the parts exist.
+#
+# `relative_uncertainty` is a judgement made for this project from the spread
+# between sources. It is not a figure quoted by any source.
+
+[aluminium_6061_t6]
+name = "Aluminium 6061-T6"
+density_kg_m3 = 2700.0
+specific_heat_J_kgK = 896.0
+conductivity_W_mK = 167.0
+basis = "published"
+valid_range_C = [20.0, 45.0]
+relative_uncertainty = { conductivity = 0.07, specific_heat = 0.06 }
+source = "https://www.aerospacemetals.com/wp-content/uploads/2023/06/Aluminum-6061-T6-6061-T651.pdf"
+note = "Datasheet: k at 25 C; no temperature given for density or specific heat. The range is the project's assumption. NIST cryogenic fits evaluated at 300 K give k = 155 and cp = 954 (https://trc.nist.gov/cryogenics/materials/6061%20Aluminum/6061_T6Aluminum_rev.htm), so cp is uncertain by about 6%."
+
+[stainless_304]
+name = "Stainless steel 304 (1.4301)"
+density_kg_m3 = 7900.0
+specific_heat_J_kgK = 500.0
+conductivity_W_mK = 15.0
+basis = "published"
+valid_range_C = [20.0, 45.0]
+relative_uncertainty = { conductivity = 0.05, specific_heat = 0.06 }
+source = "https://www.swisssteel-group.com/content-media/documents/Data-Sheets/Stainless-Steel/Datenblatt_4301_UK.pdf"
+note = "Datasheet: k and cp at 20 C. The range is the project's assumption. NIST cryogenic fits evaluated at 300 K give k = 15.3 and cp = 469 (https://trc.nist.gov/cryogenics/materials/304Stainless/304Stainless_rev.htm)."
+
+[pmma_cast]
+name = "Cast acrylic (PMMA)"
+density_kg_m3 = 1190.0
+specific_heat_J_kgK = 1465.0
+conductivity_W_mK = 0.189
+basis = "published"
+valid_range_C = [20.0, 45.0]
+relative_uncertainty = { conductivity = 0.05, specific_heat = 0.06 }
+source = "https://www.perspex.co.uk/Perspex/media/General/technical-library/PDFs/Perspex-Cell-Cast-Acrylic-Technical-Data-Sheet-(Complete)_EN-2019.pdf"
+note = "Datasheet lists 0.35 cal/g C, converted here to 1465 J/kg K, and gives no test temperatures. The range is the project's assumption. Netzsch lists cp 1450 to 1470 and k 0.16 to 0.25 for PMMA in general (https://analyzing-testing.netzsch.com/en/polymers-netzsch-com/engineering-thermoplastics/pmma-polymethylmethacrylate)."
